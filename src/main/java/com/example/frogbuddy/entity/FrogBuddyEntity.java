@@ -28,7 +28,7 @@ import net.minecraft.world.World;
 
 import java.util.UUID;
 
-public class FrogBuddyEntity extends PathAwareEntity {
+public class FrogBuddyEntity extends net.minecraft.entity.passive.FrogEntity {
     private static final TrackedData<Integer> BODY_COLOR = DataTracker.registerData(FrogBuddyEntity.class, TrackedDataHandlerRegistry.INTEGER);
     private static final TrackedData<Integer> HEAD_HAT = DataTracker.registerData(FrogBuddyEntity.class, TrackedDataHandlerRegistry.INTEGER);
     private static final TrackedData<String> CUSTOM_PATTERN = DataTracker.registerData(FrogBuddyEntity.class, TrackedDataHandlerRegistry.STRING);
