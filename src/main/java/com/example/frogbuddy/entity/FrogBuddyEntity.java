@@ -43,7 +43,7 @@ public class FrogBuddyEntity extends net.minecraft.entity.passive.FrogEntity {
     private int talkCooldown = 100;
     private int mineCooldown = 240;
 
-    public FrogBuddyEntity(EntityType<? extends PathAwareEntity> type, World world) {
+    public FrogBuddyEntity(EntityType type, World world) {
         super(type, world);
         this.setPersistent();
     }
